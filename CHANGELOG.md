@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+### Minor Changes
+
+- 7b44838: Require Node.js 26 or newer (`engines.node` is now `>=26`).
+
+### Patch Changes
+
+- fce7b58: Relicensed under the MIT License (was AGPL-3.0-or-later).
+
 ## 0.3.0
 
 ### Minor Changes
