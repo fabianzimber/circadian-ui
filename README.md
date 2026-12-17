@@ -328,6 +328,8 @@ Circadian UI nudges foreground tokens until they meet your configured contrast r
 
 ## Development
 
+Requires Node >=26 (see `.node-version`).
+
 ```bash
 npm ci
 npm run lint
@@ -347,6 +349,7 @@ cd demo
 npm ci
 npm run dev      # Vite dev server
 npm run preview  # production build in wrangler dev
+npm run deploy   # build and wrangler deploy
 ```
 
 ---
